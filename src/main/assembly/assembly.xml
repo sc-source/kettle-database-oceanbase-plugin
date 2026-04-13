@@ -14,6 +14,17 @@
         <include>*.jar</include>
       </includes>
     </fileSet>
+    <!-- JDBC drivers etc.: place JARs in project lib/ (excluding kettle-*.jar used only for compile) -->
+    <fileSet>
+      <directory>${project.basedir}/lib</directory>
+      <outputDirectory>lib/</outputDirectory>
+      <includes>
+        <include>*.jar</include>
+      </includes>
+      <excludes>
+        <exclude>kettle-*.jar</exclude>
+      </excludes>
+    </fileSet>
   </fileSets>
   <dependencySets>
     <dependencySet>

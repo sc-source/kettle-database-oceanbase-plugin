@@ -6,7 +6,10 @@
              http://www.osgi.org/xmlns/blueprint/v1.0.0 http://www.osgi.org/xmlns/blueprint/v1.0.0/blueprint.xsd
              http://www.pentaho.com/xml/schemas/pentaho-blueprint http://www.pentaho.com/xml/schemas/pentaho-blueprint.xsd">
 
-    <bean id="FileStreamMeta" class="org.pentaho.di.trans.step.filestream.FileStreamMeta" scope="prototype">
-        <pen:di-plugin type="org.pentaho.di.core.plugins.StepPluginType"/>
+    <bean id="OceanBaseMysqlDatabaseMeta" class="org.pentaho.di.plugins.oceanbase.OceanBaseMysqlDatabaseMeta" scope="prototype">
+        <pen:di-plugin type="org.pentaho.di.core.plugins.DatabasePluginType"/>
+    </bean>
+    <bean id="OceanBaseOracleDatabaseMeta" class="org.pentaho.di.plugins.oceanbase.OceanBaseOracleDatabaseMeta" scope="prototype">
+        <pen:di-plugin type="org.pentaho.di.core.plugins.DatabasePluginType"/>
     </bean>
 </blueprint>
